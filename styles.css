@@ -1,0 +1,11 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+    background-color: #f0f0f0;
+    transition: background-color 0.5s; /* Animación de cambio de color */
+}
+
+h1 {
+    color: #333;
+}
